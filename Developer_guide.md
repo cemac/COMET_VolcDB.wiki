@@ -22,5 +22,7 @@ mailpassword=password
 # Databases
 
 * volcano.db Volcano info, edit data base
-* users.db (user database, when in production mode this will not be version controlled)
+* users.db (user database, gitcrypted)
 * sitetext.db (static site text)
+
+The databases need to be owned by commetapp so when a db is updated the permissions must be changed  `chown cometapp:cometapp <filename>`
